@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+}
+html, body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #000;
+    color: #fff;
+    font-family: Helvetica, Arial, sans-serif;
+}
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background-image: url("../slapbet.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.countdown-page {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 16px 18px;
+}
+.slap-logo {
+    display: block;
+    width: min(600px, 90vw);
+    height: auto;
+    margin: 0 auto 42px;
+}
+#countdown-area, #target-image {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#countdownDisp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    max-width: 100%;
+    margin-top: 70px;
+}
+.digit-group {
+    display: flex;
+    align-items: center;
+}
+.digit {
+    display: block;
+    width: clamp(25px, 7.5vw, 72px);
+    height: auto;
+}
+.colon {
+    display: block;
+    width: clamp(13px, 3.75vw, 36px);
+    height: auto;
+}
+.target-label {
+    margin: 22px 0 0;
+    color: #fff;
+    font-size: clamp(12px, 2vw, 18px);
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-align: center;
+}
+#target-image img {
+    display: block;
+    width: min(600px, 90vw);
+    height: auto;
+}
+.preservation-notice {
+    width: min(900px, 100%);
+    margin-top: auto;
+    padding: 30px 12px 0;
+    color: rgba(255,255,255,.65);
+    font-size: 10px;
+    line-height: 1.5;
+    text-align: center;
+}
+[hidden] {
+    display: none !important;
+}
+@media (max-width: 520px) {
+    .countdown-page {
+        padding-top: 20px;
+    }
+    .slap-logo {
+        margin-bottom: 30px;
+    }
+    .preservation-notice {
+        padding-top: 24px;
+    }
+}

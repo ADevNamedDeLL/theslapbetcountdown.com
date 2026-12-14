@@ -1,0 +1,41 @@
+.searchgrid {
+  display: inline-block;
+  padding: 20px 0 20px 18px;
+  /*margin: 0 10px;*/
+  background: #ffffff;
+}
+.searchgrid li {
+  background: #ffffff;
+  border: 1px solid #ababab;
+  width: 176px;
+  height: 176px;
+  padding: 0;
+  margin: 10px 7px;
+  float: left;
+  list-style: none;
+}
+.searchgrid li:hover {
+  border: solid 1px #17b6d6;
+}
+.searchgrid li p {
+  font-size: .9em;
+  letter-spacing: .02em;
+  height: 50px;
+  width: 172px;
+  padding: 0 4px;
+  display: table-cell;
+  vertical-align: middle;
+  text-align: center;
+  line-height: 1.2em;
+}
+.searchgrid li img {
+  margin: -6px 0 0 3px;
+}
+.searchgrid li div {
+  text-align: left;
+  margin: -6px 0 4px;
+}
+.searchgrid li div img {
+  cursor: pointer;
+  margin-top: 2px;
+}

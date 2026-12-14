@@ -1,0 +1,219 @@
+/* FORM */
+.form h4 {
+  margin-bottom: 10px;
+}
+.form tr td {
+  padding: 5px 10px 5px 0;
+}
+.form .ui-inputtext.ui-widget {
+  width: 100%;
+}
+div.formField {
+  padding: 10px 0 !important;
+  clear: both;
+}
+.formField span {
+  float: left;
+  font-size: .8em;
+  font-weight: 700;
+  margin: 5px 10px;
+}
+.formField input {
+  float: right;
+}
+.formField .checkbox {
+  float: left;
+  margin: 0 10px 15px;
+}
+.formtable th {
+  font-size: .7em;
+  height: 20px;
+  padding: 3px;
+  border: 1px solid #ababab;
+  vertical-align: middle;
+}
+.formtable,
+.formtable .ui-inputfield,
+.formtable input {
+  border: none;
+}
+.formtable td {
+  border: 1px solid #ababab;
+  height: 20px;
+  padding: 3px;
+  vertical-align: middle !important;
+}
+.formtable td select {
+  border: none !important;
+}
+.formtable.removeextraborder td {
+  border: none;
+  padding: 0;
+}
+.splitbuttonleft span:first-child {
+  margin-left: -11px;
+}
+.ui-panel .ui-panel-content {
+  padding: 0;
+}
+/* INPUT */
+input,
+input[type="password"],
+input[type="search"] {
+  border: 1px solid #ababab;
+  font-size: .8em;
+}
+input.checkbox {
+  height: 15px !important;
+  width: 15px !important;
+  border: none !important;
+}
+input.upload {
+  width: 100%;
+  margin-bottom: 5px;
+  padding-top: 4px;
+}
+textarea,
+input,
+.ui-inputfield,
+.ui-inputfield.ui-inputtext.ui-widget.ui-state-default.ui-corner-all.ui-autocomplete-input,
+select {
+  outline: none;
+  padding: 3px;
+}
+/* SELECT */
+select {
+  font-size: .8em;
+  height: 28px;
+}
+select.multiple {
+  height: 100px;
+}
+.largeselect {
+  width: 190px !important;
+  margin: 0 !important;
+  border: 1px solid #ababab;
+  padding: 0;
+}
+label.ui-selectonemenu-label {
+  font-size: .7em;
+  padding: 6px 3px;
+}
+.ui-selectonemenu {
+  border: 1px solid #ababab;
+}
+.ui-selectonemenu-trigger {
+  background: url('../../image/arrow_select.png') no-repeat;
+  margin: 7px 0 0;
+  padding: 0;
+}
+.ui-selectonemenu-panel {
+  background: #ffffff;
+  overflow-y: scroll;
+}
+.ui-selectonemenu-item {
+  font-size: .7em;
+}
+.ui-autocomplete {
+  list-style-type: none;
+}
+.ui-autocomplete{
+  background-color: #ffffff;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Shadow(Strength=3, Direction=120, Color='#000000')";
+  filter: progid:DXImageTransform.Microsoft.Shadow(Strength=3, Direction=120, Color='#000000');
+  font-size: .8em;
+}
+.ui-menu,
+.datapanel ul li:hover {
+  background-color: #ffffff;
+  -moz-box-shadow: 0 5px 10px rgba(0, 0, 0, 0.8);
+  -webkit-box-shadow: 0 5px 10px rgba(0, 0, 0, 0.8);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.8);
+  -ms-filter: "progid:DXImageTransform.Microsoft.Shadow(Strength=3, Direction=120, Color='#000000')";
+  filter: progid:DXImageTransform.Microsoft.Shadow(Strength=3, Direction=120, Color='#000000');
+  font-size: .8em;
+}
+.ui-selectmanymenu {
+  width: 100%;
+  height: 70px !important;
+  border: 1px solid #ababab !important;
+  font-size: .7em;
+}
+/* SEARCH  */
+.advancedsearch {
+  margin: 0 0 0 20px;
+  border: none;
+}
+.advancedsearch .ui-fieldset-legend.ui-corner-all.ui-state-default {
+  background: none !important;
+}
+.advancedsearch legend {
+  color: #17b6d6;
+  font-weight: 700;
+  margin-left: -6px;
+}
+th.headerleft,
+.headerleft th {
+  text-align: left;
+}
+td.checkbox{
+	padding-top: 5px !important;
+	padding-left: 10px !important;
+}
+.checkbox td:first-child,
+.checkboxCol1 {
+  border: none !important;
+  padding-top: 5px !important;
+}
+th.checkboxCol1,
+.checkboxCol1 th {
+  border: none !important;
+}
+.outputtext {
+  font-size: .7em;
+  font-weight: 700;
+  text-align: left !important;
+  padding-right: 5px;
+}
+/* ACCORDION */
+
+.ui-accordion .ui-accordion-content {
+  padding: 10px 0 0;
+}
+.ui-accordion-header {
+  height: 25px;
+  padding-bottom: 5px;
+  font-size: .9em;
+  background: #ababab;
+  font-weight: 700;
+}
+.ui-accordion-header a {
+  margin-left: -25px;
+  padding-bottom: 25px;
+}
+/* ERROR */
+span.fielderror {
+  color: red;
+}
+.ui-inputfield.ui-state-error,
+input.ui-state-error {
+  background: url('../../image/error.png');
+  background-color: #ffffff;
+  background-repeat: no-repeat;
+  background-position: right;
+}
+.ui-selectonemenu-trigger.ui-state-default.ui-corner-right.ui-state-error {
+  background: url('../../image/error.png');
+  background-color: #ffffff;
+  background-repeat: no-repeat;
+  background-position: right;
+  margin-top: -4px;
+}
+.buttonrow {
+    padding:20px 0;
+    clear:both;
+}
+.buttonrow .ui-commandlink {
+    margin-right:5px;
+    margin:0 5px 0 10px;
+}

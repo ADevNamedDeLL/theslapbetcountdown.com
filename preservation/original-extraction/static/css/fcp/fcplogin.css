@@ -1,0 +1,30 @@
+.loginPanel{
+	padding-top: 10px;
+}
+.loginPanel td{
+	color: #ffffff;
+	padding: 2px 2px 0 2px;
+	font-size: .9em;
+}
+.loggedin {
+  background-color: #666666;
+  width: 200px;
+  height: 40px;
+  padding-top: 5px;
+  padding-left: 10px;
+  float: right;
+}
+.loggedin p {
+  float: left;
+  margin: 12px 5px;
+  color: #ffffff;
+  font-size: .9em;
+  max-width: 95px; 
+  overflow: hidden; 
+  text-overflow: ellipsis; 
+  white-space: nowrap;
+}
+.loggedin .ui-commandlink{
+  float: right;
+  margin: 4px 10px;
+}

@@ -1,0 +1,167 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<meta http-equiv="x-ua-compatible" content="IE=9;" /><head><link type="text/css" rel="stylesheet" href="javax.faces.resource/primefaces.css__q_320601f38e.jsf" /><script type="text/javascript" src="javax.faces.resource/jquery/jquery.js__q_320601f38e.jsf"></script><script type="text/javascript" src="javax.faces.resource/primefaces.js__q_320601f38e.jsf"></script><script type="text/javascript" src="javax.faces.resource/idlemonitor/idlemonitor.js__q_320601f38e.jsf"></script>
+		<meta name="description" content="Fox Consumer Products is the official source for Fox film and television brand information, including press releases, brand decks, sizzle reels and more." />
+		<link rel="canonical" href="https://fcpglobal.com/index.jsf" />
+		<title>Fox Consumer Products</title>
+		<script type="text/javascript" src="static/js/jquery-ui-1.8.18.min.js"></script>
+		<script type="text/javascript" src="static/js/jwplayer.js"></script>
+		<script type="text/javascript" src="static/js/swfobject.js"></script>
+		<script type="text/javascript" src="static/js/functions__q_e08195a08a.js"></script>
+		<link rel="stylesheet" type="text/css" href="static/css/fcp.css" /></head><body>
+		<div class="container">
+<form id="j_idt14" name="j_idt14" method="post" action="index.jsf" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="j_idt14" value="j_idt14" />
+<script id="j_idt14-continueSessionComponent-ConfirmDialog_s" type="text/javascript">$(function() {PrimeFaces.cw('ConfirmDialog','continueSessionComponent',{id:'j_idt14-continueSessionComponent-ConfirmDialog'});});</script><div id="j_idt14-continueSessionComponent-ConfirmDialog" class="ui-confirm-dialog ui-dialog ui-widget ui-widget-content ui-corner-all ui-helper-hidden ui-shadow confirm"><div class="ui-dialog-titlebar ui-widget-header ui-helper-clearfix ui-corner-top"><span class="ui-dialog-title">Warning</span><a href="index.jsf" class="ui-dialog-titlebar-icon ui-dialog-titlebar-close ui-corner-all"><span class="ui-icon ui-icon-closethick"></span></a></div><div class="ui-dialog-content ui-widget-content"><p><span class="ui-icon ui-icon-alert ui-confirm-dialog-severity"></span>For security purposes, inactive sessions are timed out after one hour. Would you like to Continue or Logout?</p></div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><button id="j_idt14-continueSessionComponent-decline" name="j_idt14-continueSessionComponent-decline" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" onclick="continueSessionComponent.hide();;PrimeFaces.ab({source:'j_idt14-continueSessionComponent-decline'});return false;" type="submit"><span class="ui-button-text">Continue</span></button><script id="j_idt14-continueSessionComponent-decline_s" type="text/javascript">PrimeFaces.cw('CommandButton','widget_j_idt14_continueSessionComponent_decline',{id:'j_idt14-continueSessionComponent-decline'});</script><button id="j_idt14-continueSessionComponent-confirm" name="j_idt14-continueSessionComponent-confirm" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" type="submit"><span class="ui-button-text">Logout</span></button><script id="j_idt14-continueSessionComponent-confirm_s" type="text/javascript">PrimeFaces.cw('CommandButton','widget_j_idt14_continueSessionComponent_confirm',{id:'j_idt14-continueSessionComponent-confirm'});</script></div></div><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="2705925527109714302:-5149707814022477857" autocomplete="off" />
+</form>
+<form id="headerForm" name="headerForm" method="post" action="index.jsf" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="headerForm" value="headerForm" />
+
+				<div>
+					<table class="header" style="width: 100%">
+						<tr>
+							<td style="width: 550px">
+								<a href="index.jsf"><img src="static/image/logo_fcp.jpg" alt="Twentieth Century Fox Consumer Products Logo" /></a>
+								<h1>CONSUMER PRODUCTS</h1>
+								<p style="color: white;"><a href="/common/news.jsf?faces-redirect=true" style="color: white">News</a>
+									   |    <a href="/common/about.jsf?faces-redirect=true" style="color: white">About Us</a>
+									   |    <a href="/common/contact.jsf?faces-redirect=true" style="color: white">Contact Us</a>
+								</p>
+							</td>
+							<td>
+								<div class="headernavigation">
+										<div class="loginPanel">
+											<table>
+												<tr>
+													<td>Username/Email</td>
+													<td>Password</td>
+												</tr>
+												<tr>
+													<td><input id="headerForm-userName" name="headerForm-userName" type="text" size="25" tabindex="1" class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all" /><script id="headerForm-userName_s" type="text/javascript">PrimeFaces.cw('InputText','widget_headerForm_userName',{id:'headerForm-userName'});</script><span id="headerForm-j_idt27"></span><script type="text/javascript">$(function(){PrimeFaces.focus('headerForm-userName');});</script>
+													</td>
+													<td><input id="headerForm-password" name="headerForm-password" type="password" class="ui-inputfield ui-password ui-widget ui-state-default ui-corner-all" size="25" tabindex="2" /><script id="headerForm-password_s" type="text/javascript">$(function(){PrimeFaces.cw('Password','widget_headerForm_password',{id:'headerForm-password'});});</script>
+													</td>
+													<td><a id="headerForm-applicationLogin" href="index.jsf" class="ui-commandlink" onclick="PrimeFaces.addSubmitParam('headerForm',{'headerForm-applicationLogin':'headerForm-applicationLogin'}).submit('headerForm');" tabindex="4">Login</a>
+													</td>
+												</tr>
+												<tr>
+													<td></td>
+													<td style="padding-top: 5px;"><input id="headerForm-activeDirectoryAuthenticationCheckbox" type="checkbox" name="headerForm-activeDirectoryAuthenticationCheckbox" tabindex="3" /><label for="headerForm-activeDirectoryAuthenticationCheckbox" style="vertical-align: top;">
+Login with Fox ID</label>
+													</td>
+												</tr>
+											</table>
+										</div>
+								</div>
+							</td>
+						</tr>
+					</table>
+				</div><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="2705925527109714302:-5149707814022477857" autocomplete="off" />
+</form><div id="messages" class="ui-messages ui-widget"></div>
+<form id="contentForm" name="contentForm" method="post" action="index.jsf" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="contentForm" value="contentForm" />
+
+			<div class="announcements">
+				<div class="splash"><img id="contentForm-bgImage" src="static/image/announcement_splash_showman.jpg" />
+				</div>
+				<div class="splashoverlay">
+					<div class="overlayheading"><span id="contentForm-announcementAssetOutputPanel">
+							<h2>Greatest Showman</h2>
+							<p>In celebration of the highly-anticipated holiday release, "The Greatest Showman," Fox Consumer Products revealed an innovative collaboration with STORY, New York’s ever-changing concept store.  STORY unveiled "Home for the Holidays," the ‘something for everyone’ gift shop experience inspired by “The Greatest Showman.” Now open through January 1st, STORY takes you under the Big Top to offer the ultimate one-stop-holiday gift guide, filled with over 2,000 gifts and exclusive collaborations organized by themed rooms for each of your gift recipients: him, her, kids, and everyone.</p></span>
+					</div>
+					<div class="featuredannouncements">
+						<h4>Featured Announcements</h4><a id="contentForm-AnnouncementLinkOne" href="index.jsf" class="ui-commandlink" onclick="PrimeFaces.ab({source:'contentForm-AnnouncementLinkOne',process:'contentForm-AnnouncementLinkOne',update:'contentForm-announcementAssetOutputPanel',oncomplete:function(xhr,status,args){switchAnnouncement(0);;}});return false;">
+							<div style="border:1px solid #666666;" id="announcementContainer0">
+								<img src="static/image/announcement_showman.jpg" alt="Greatest Showman" />
+								<p>Greatest Showman</p>
+							</div></a><a id="contentForm-AnnouncementLinkTwo" href="index.jsf" class="ui-commandlink" onclick="PrimeFaces.ab({source:'contentForm-AnnouncementLinkTwo',process:'contentForm-AnnouncementLinkTwo',update:'contentForm-announcementAssetOutputPanel',oncomplete:function(xhr,status,args){switchAnnouncement(1);;}});return false;">
+							<div id="announcementContainer1">
+								<img src="static/image/announcement_buffy.jpg" alt="Buffy's 20th" />
+								<p>Buffy's 20th</p>
+							</div></a><a id="contentForm-AnnouncementLinkThree" href="index.jsf" class="ui-commandlink" onclick="PrimeFaces.ab({source:'contentForm-AnnouncementLinkThree',process:'contentForm-AnnouncementLinkThree',update:'contentForm-announcementAssetOutputPanel',oncomplete:function(xhr,status,args){switchAnnouncement(2);;}});return false;">
+							<div id="announcementContainer2">
+								<img src="static/image/announcement_bobs_burgers_pop.jpg" alt="Bob's Burgers" />
+								<p>Bob's Burgers</p>
+							</div></a>
+                    </div>
+				</div>
+			</div>
+			<div class="sizzleReelPlayer"><span id="contentForm-videoContainerPanel">
+					<a href="javascript:void(0)" onclick="hideVideoPlayer();" class="x">X</a><span id="contentForm-mediaComponentPanel">
+	<div id="videoPlayerContainer" class="media-container align-center">
+			<object id="videoPlayer" name="videoPlayer" width="600" height="400" type="application/x-shockwave-flash" data="/static/flash/5.3.swf">
+				<param name="allowfullscreen" value="true" />
+				<param name="allowscriptaccess" value="always" />
+				<param name="flashvars" value="provider=/static/flash/SmoothStreamingProvider-1.4.27.swf&amp;autostart=false&amp;file=http://fcpmediaqa.foxinc.com/.ssm/Manifest" />
+				<div>
+					<h1>Alternative content</h1>
+					<p>
+						<a href="http://www.adobe.com/go/getflashplayer"><img src="http://www.adobe.com/images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" style="border: none;" />
+						</a>
+					</p>
+				</div>
+			</object>
+	</div></span></span>
+			</div>
+			<div>
+				<div class="searchgrid_content" style="margin-top:-5px; padding: 12px;"><span id="contentForm-propertySearchComponent-searchResultPanel">
+			<div class="searchgrid"><div id="contentForm-propertySearchComponent-searchResultList" class="ui-datalist ui-widget"><div id="contentForm-propertySearchComponent-searchResultList_content" class="ui-datalist-content ui-widget-content"><ul id="contentForm-propertySearchComponent-searchResultList_list" class="ui-datalist-data"><li class="ui-datalist-item">
+						<p>The Simpsons</p>
+						<img src="common-asset/index__q_a32b16794c.html" alt="The Simpsons" />
+						<div>
+						</div></li><li class="ui-datalist-item">
+						<p>Family Guy</p>
+						<img src="common-asset/index__q_ee5b21dabd.html" alt="Family Guy" />
+						<div>
+						</div></li><li class="ui-datalist-item">
+						<p>Bob's Burgers</p>
+						<img src="common-asset/index__q_805107f99a.html" alt="Bob's Burgers" />
+						<div>
+						</div></li><li class="ui-datalist-item">
+						<p>The X-Files</p>
+						<img src="common-asset/index__q_e1a29583df.html" alt="The X-Files" />
+						<div>
+						</div></li><li class="ui-datalist-item">
+						<p>Buffy the Vampire Slayer</p>
+						<img src="common-asset/index__q_5496d8a57f.html" alt="Buffy the Vampire Slayer" />
+						<div>
+						</div></li><li class="ui-datalist-item">
+						<p>Ice Age</p>
+						<img src="common-asset/index__q_d2962e8015.html" alt="Ice Age" />
+						<div>
+						</div></li><li class="ui-datalist-item">
+						<p>Love Simon</p>
+						<img src="common-asset/index__q_5705692c98.html" alt="Love Simon" />
+						<div>
+						</div></li><li class="ui-datalist-item">
+						<p>Planet of the Apes</p>
+						<img src="common-asset/index__q_585681fad8.html" alt="Planet of the Apes" />
+						<div>
+						</div></li><li class="ui-datalist-item">
+						<p>Ferdinand</p>
+						<img src="common-asset/index__q_4419cdaa7a.html" alt="Ferdinand" />
+						<div>
+						</div></li><li class="ui-datalist-item">
+						<p>The Predator</p>
+						<img src="common-asset/index__q_8457b88201.html" alt="The Predator" />
+						<div>
+						</div></li></ul></div></div><script id="contentForm-propertySearchComponent-searchResultList_s" type="text/javascript">$(function() { PrimeFaces.cw('DataList','widget_contentForm_propertySearchComponent_searchResultList',{id:'contentForm-propertySearchComponent-searchResultList'});});</script>
+			</div></span>
+				</div>
+				
+			</div><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="2705925527109714302:-5149707814022477857" autocomplete="off" />
+</form>
+<form id="footerForm" name="footerForm" method="post" action="index.jsf" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="footerForm" value="footerForm" />
+
+				<div class="footer">
+					<p>
+						© 2018 Fox Consumer Products, Inc. All Rights Reserved.
+						   |    <a href="/common/news.jsf?faces-redirect=true">News</a>
+						   |    <a href="/common/about.jsf?faces-redirect=true">About</a>
+						   |    <a href="/common/contact.jsf?jsf-redirect=true">Contact</a>
+					</p>
+				</div><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="2705925527109714302:-5149707814022477857" autocomplete="off" />
+</form>
+		</div></body>
+</html>

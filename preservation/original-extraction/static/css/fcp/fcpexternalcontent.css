@@ -1,0 +1,75 @@
+/*external*/
+
+.external{
+	padding: 20px 15px 0;
+}
+
+.external h2 {
+	font-size: 28px;
+    padding: 0 10px 20px;
+}
+
+.external h3 {
+	font-size: 20px;
+	padding: 0 10px 20px;
+}
+
+.external blockquote {
+	border-left: 4px solid #666666;
+	padding-left: 5px;
+	margin-left: 10px;
+}
+
+.external p {
+	margin-bottom: 20px;
+	padding-left: 10px;
+	padding-right: 10px;
+	padding-top: 5px;
+}
+
+.external img{
+	max-width: 98%;
+	max-height: 98%;
+	padding: 10px;
+}
+
+.external strong {
+	font-weight: 700;
+}
+
+.external a {
+	text-decoration: underline;
+	font-weight: bold;
+}
+
+.external ul {
+	margin-bottom: 15px;
+	padding-left: 25px;
+	padding-right: 10px;
+}
+
+.external li {
+	list-style-type: disc;
+	margin-bottom: 15px;
+	padding-right: 10px;
+}
+
+.external .feedtitle {
+	padding: 0 10px 5px;
+}
+
+.external .feedtitle a {
+    text-decoration: none; 
+    font-weight: bold;
+}
+
+.external .footnote {
+	padding: 0 10px 10px;
+	text-align: right;
+	font-weight: bold;
+}
+
+.external .more-link {
+	text-decoration: underline;
+	font-weight: bold;
+}

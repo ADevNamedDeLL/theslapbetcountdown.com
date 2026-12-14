@@ -1,0 +1,247 @@
+/* SEARCH RESULTS */
+.searchresults {
+  margin-top: 10px;
+  clear: both;
+  overflow: hidden;
+}
+.searchresults table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+}
+.searchresults tr {
+  height: 22px;
+}
+.searchresults th {
+  text-align: left;
+  height: 36px;
+  background: #666666;
+}
+.searchresults th span {
+  color: #ffffff;
+  font-family: inherit;
+  font-size: .9em;
+  letter-spacing: .07em;
+  background: #ababab;
+  padding: 5px;
+  cursor: pointer;
+}
+.searchresults td {
+  border: none !important;
+  font-size: .75em;
+  padding-left: 7px !important;
+}
+.searchresults td .last {
+  padding-left: 0px !important;
+}
+.searchresults td .ui-commandlink {
+  background: none;
+  color: #666666;
+}
+.searchresults td a {
+    color: #666;
+    font-size: 13px;
+    font-weight: bold;
+    background: inherit;
+}
+.searchresults th:first-child {
+  padding-left: 8px;
+}
+.searchresults .grid-40 div.ui-dt-c {
+  width: 40px;
+}
+.searchresults .grid-80 div.ui-dt-c {
+  width: 80px;
+}
+.searchresults .grid-120 div.ui-dt-c {
+  width: 120px;
+}
+.searchresults .grid-160 div.ui-dt-c {
+  width: 160px;
+}
+.searchresults .grid-200 div.ui-dt-c {
+  width: 200px;
+}
+.searchresults .grid-240 div.ui-dt-c {
+  width: 240px;
+}
+.searchresults .grid-280 div.ui-dt-c {
+  width: 280px;
+}
+.searchresults .grid-320 div.ui-dt-c {
+  width: 320px;
+}
+.searchresults .grid-360 div.ui-dt-c {
+  width: 360px;
+}
+.searchresults .grid-400 div.ui-dt-c {
+  width: 400px;
+}
+.searchresults .grid-440 div.ui-dt-c {
+  width: 440px;
+}
+.searchresults .grid-480 div.ui-dt-c {
+  width: 480px;
+}
+.searchresults .grid-520 div.ui-dt-c {
+  width: 520px;
+}
+.searchresults .grid-560 div.ui-dt-c {
+  width: 560px;
+}
+.searchresults .grid-600 div.ui-dt-c {
+  width: 600px;
+}
+.searchresults .grid-640 div.ui-dt-c {
+  width: 640px;
+}
+.searchresults .grid-680 div.ui-dt-c {
+  width: 680px;
+}
+.searchresults .grid-720 div.ui-dt-c {
+  width: 720px;
+}
+.searchresults .grid-760 div.ui-dt-c {
+  width: 760px;
+}
+.searchresults .grid-800 div.ui-dt-c {
+  width: 800px;
+}
+.searchresults .grid-840 div.ui-dt-c {
+  width: 840px;
+}
+.searchresults .grid-880 div.ui-dt-c {
+  width: 880px;
+}
+.searchresults .grid-920 div.ui-dt-c {
+  width: 920px;
+}
+.searchresults .grid-960 div.ui-dt-c {
+  width: 960px;
+}
+.searchresults div.ui-dt-c {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 65px;
+  padding: 4px 0 !important;
+}
+.searchresults .medium div.ui-dt-c {
+  width: 85px;
+}
+.searchresults .large div.ui-dt-c {
+  width: 100px;
+}
+.searchresults .extralarge div.ui-dt-c {
+  width: 120px;
+}
+.searchresults .magnum div.ui-dt-c {
+  width: 150px;
+}
+.searchresults .supermagnum div.ui-dt-c {
+  width: 200px;
+}
+.searchresults .extrasupermagnum div.ui-dt-c {
+  width: 300px;
+}
+.searchresults .wraptext div.ui-dt-c {
+  white-space: normal !important;
+}
+.searchresults .ui-button-text-only .ui-button-text {
+  padding: 0;
+}
+.searchresults .ui-commandlink {
+  padding: 3px 5px 5px 0;
+  background: #ababab;
+}
+.searchresults .ui-datatable-even {
+  background: #ffffff;
+}
+.searchresults .ui-datatable-odd {
+  background: #ababab;
+}
+.searchresults.alternative .ui-datatable-odd {
+  background: #ffffff;
+  border-top: 1px solid #ababab;
+  border-bottom: 1px solid #ababab;
+}
+.searchresults.alternative .brandiconsmall span {
+  background: none;
+}
+:root .searchresults th span {
+  padding: 6px !important;
+}
+@-moz-document url-prefix() {
+  .searchresults th span {
+    padding: 6px 5px 5px;
+  }
+}
+.spacer div {
+  width: 5px !important;
+}
+.spacer div span {
+  background: #666666 !important;
+}
+/* PAGE SCROLL AT BOTTOM OF LISTS */
+.pageScroll {
+  margin: 10px 0px;
+}
+.pageScroll span {
+  margin: 0 10px 0 5px;
+}
+.pageScroll input {
+  margin-top: 2px;
+  background: #ffffff;
+  color: #666666;
+  border: 1px solid #ababab;
+  width: 40px;
+  height: 14px;
+  text-align: center;
+  vertical-align: center;
+}
+.pageScroll .ui-commandlink {
+  background: none;
+  padding: 0;
+  float: left;
+}
+.pageScroll img {
+  float: left;
+}
+.pageScroll div {
+  float: left;
+}
+.data-fields .button {
+    width:80px;
+    font-size:13px;
+    margin: 0 5px 0 10px;
+}
+.data-fields .button a {
+    font-size: 13px;
+     color:#ffffff;
+}
+.data-fields h3 {
+    margin-left: 0;
+}
+.data-fields tr td {
+    padding:5px 10px 5px 0px;
+}
+.data-fields th {
+    padding: 5px 10px 5px 10px;
+    text-align: left;
+}
+.data-fields td:first-child {
+    vertical-align: top;
+    padding-top: 9px;
+}
+.data-fields .ui-inputtext.ui-widget.input-small {
+    width: 50px;
+}
+.data-fields .ui-inputtext.ui-widget.input-medium {
+    width: 100px;
+}
+.data-fields .ui-inputtext.ui-widget.input-large {
+    width: 150px;
+}
+.data-fields .ui-inputtext.ui-widget.input-xlarge {
+    width: 200px;
+}

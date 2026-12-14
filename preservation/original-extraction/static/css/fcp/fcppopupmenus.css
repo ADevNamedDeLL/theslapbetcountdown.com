@@ -1,0 +1,187 @@
+/* APP MENU */
+#popup_app_menu {
+  background-color: #666666;
+  width: 1008px !important;
+  text-align: center;
+  top: 79px !important;
+  left: 0 !important;
+  right: 0 !important;
+  left: 22.9% !important\9;
+  margin: auto !important;
+  padding: 10px;
+}
+.BlueGradient {
+  background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#2dc3e4), to(#17b6d6));
+  background: -moz-linear-gradient(top, #2dc3e4, #17b6d6);
+}
+.appmenu {
+  background: #ffffff;
+  padding: 12px;
+  display: inline-block;
+  width: 980px;
+}
+.appmenu .app {
+  float: left;
+  margin: 8px;
+  width: 180px;
+  height: 180px;
+  margin-bottom: 40px;
+}
+.appmenu .app img {
+  width: 134px;
+  height: 134px;
+  margin: 0 23px;
+}
+.appmenu .app div {
+  background-color: #17b6d6;
+  padding: 5px 0;
+  border-radius: 3px;
+  margin: 10px;
+  clear: both;
+  color: #ffffff;
+  font-weight: 700;
+  text-align: center;
+  background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#2dc3e4), to(#17b6d6));
+  background: -moz-linear-gradient(top, #2dc3e4, #17b6d6);
+}
+.appmenu .app span div {
+    margin-top: -5px;
+}
+.app span p {
+  opacity: 0.3;
+  -ms-filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=30);
+}
+.divider {
+  background-color: #ababab;
+  float: left;
+  width: 1px;
+  height: 100px;
+  margin: 40px 10px;
+}
+/* VIDEO */
+.sizzleReelDialog {
+  background: #333333;
+  width: 675px !important;
+  height: 510px !important;
+  overflow: hidden !important;
+  margin-left: -337.5px;
+  top: 50%;
+  left: 50%;
+  position: fixed;
+  -moz-box-shadow: 0 0 30px 5px #000000;
+  -webkit-box-shadow: 0 0 30px 5px #000000;
+}
+.sizzleReelDialog .ui-dialog-titlebar {
+  display: none;
+}
+.sizzleReelPlayer{
+  margin: 2.5%;
+  top: 3%;
+}
+.x {
+  float: right;
+  margin: -8px -12px 0 -10px;
+  z-index: 9999;
+  color: #ffffff;
+}
+span#contentForm-videoContainerPanel a:visited {
+  color: #ffffff;
+}
+.videolinks {
+  margin-top: 8px;
+}
+.videolinks div {
+  width: 30.25%;
+  padding: 0 1%;
+  float: left;
+  border-right: solid 1px #ffffff;
+  color: #ffffff;
+  font-size: .8em;
+  text-align: left;
+}
+.videolinks div a {
+  color: #ffffff;
+}
+.videolinks div.firstvideolinks {
+  border-left: solid 1px #ffffff;
+}
+/* CONFIRM MESSAGES */
+.confirm .ui-button-text {
+  color: #ffffff !important;
+}
+.confirm p {
+  font-size: 13px;
+}
+.confirm .ui-button {
+  padding: 2px;
+}
+.confirm .ui-dialog-titlebar {
+  margin: 0 !important;
+  padding: 2px !important;
+}
+.ui-confirm-dialog {
+  background: #ffffff !important;
+}
+.ui-confirm-dialog.confirm {
+  padding: 2px;
+}
+.confirm .ui-dialog-buttonpane{
+  text-align:center;
+  margin: 0 auto;
+}
+.confirm .ui-dialog-content{
+  width:320px;
+  text-align:center;	
+}
+.ui-dialog-confirm .ui-dialog-title,
+.ui-dialog-confirm .ui-dialog-content p,
+.ui-dialog-confirm .ui-dialog-buttonpane {
+  width: 300px;
+  text-align: center;
+  padding: 2px;
+}
+.ui-dialog-confirm .ui-dialog-buttonpane {
+  margin: -5px 0 0 7px;
+}
+.ui-dialog-confirm .ui-dialog-titlebar-icon.ui-dialog-titlebar-close,
+.ui-dialog-confirm .ui-dialog-titlebar-icon.ui-dialog-titlebar-close.ui-state-hover {
+  background: url('../../image/close_small.png') no-repeat;
+  width: 12px;
+  height: 12px;
+  padding: 1px;
+}
+/* MORE */
+.more {
+  font-size: .75em;
+  color: #17b6d6;
+  float: right;
+  margin: 17px 8px 0 0;
+}
+div.morepopup {
+  background: #ffffff;
+  border: 1px solid #666666;
+  padding: 10px !important;
+  position: relative;
+  font-size: .8em;
+  display: inline-block;
+}
+div.morepopup .moreclose {
+  float: right;
+  color: #17b6d6;
+}
+.moreitem {
+  float: left;
+  clear: both;
+  width: 300px;
+  height: 45px;
+}
+.moreitem div {
+  float: left;
+  margin: 17px 0 0 10px !important;
+}
+.moreitem img {
+  float: left;
+}
+div.moredate {
+  float: right;
+}

@@ -1,0 +1,500 @@
+[
+  {
+    "url": "http://api.facebook.com/restserver.php?method=links.getStats&format=json&callback=",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://api.tweetmeme.com/button.js?url=",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://apis.google.com/js/plusone.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://connect.facebook.net/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://fcpmediaqa.foxinc.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/js/functions.js?version=5",
+    "depth": 1
+  },
+  {
+    "url": "http://l.longtailvideo.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/js/jwplayer.js",
+    "depth": 1
+  },
+  {
+    "url": "http://l.longtailvideo.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/js/jwplayer.js",
+    "depth": 1
+  },
+  {
+    "url": "http://lp.longtailvideo.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/js/jwplayer.js",
+    "depth": 1
+  },
+  {
+    "url": "http://platform.twitter.com/widgets.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://s7.addthis.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://s7.addthis.com/static/postshare/c00.html",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com/all.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com/num/cb.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com/save.html",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com:80/OneMore.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com:80/alarm.html",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com:80/css/addthis_widget.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com:80/css/countdown.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com:80/css/countdown.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com:80/css/date-functions.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com:80/css/datechooser.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com:80/num/cb.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com:80/num/colon.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com:80/save.html",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com:80/slap.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://theslapbetcountdown.com:80/slapbet.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://twitter.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://twitter.com/%s",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://twitter.com/share",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.adobe.com/go/getflashplayer",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.theslapbetcountdown.com/index.jsf",
+    "depth": 1
+  },
+  {
+    "url": "http://www.adobe.com/images/shared/download_buttons/get_flash_player.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.theslapbetcountdown.com/index.jsf",
+    "depth": 1
+  },
+  {
+    "url": "http://www.facebook.com/%s",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.facebook.com/connect/prompt_feed.php?message=",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.facebook.com/dialog/feed?redirect_uri=",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.facebook.com/plugins/like.php?href=",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.facebook.com/profile.php?id=%s",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.facebook.com/sharer.php?&t=",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.flickr.com/photos/%s",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.google.com/profiles/%s",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.linkedin.com/in/%s",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com/all.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com/num/cb.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com/save.html",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com:80/OneMore.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com:80/alarm.html",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com:80/css/addthis_widget.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com:80/css/countdown.css",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com:80/css/countdown.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com:80/css/date-functions.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com:80/css/datechooser.css",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com:80/num/cb.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com:80/num/colon.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com:80/save.html",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com:80/slap.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.theslapbetcountdown.com:80/slapbet.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.theslapbetcountdown.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.youtube.com/user/%s",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.theslapbetcountdown.com/css/addthis_widget.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.youtube.com/v/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/js/jwplayer.js",
+    "depth": 1
+  },
+  {
+    "url": "https://fcpglobal.com/index.jsf",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.theslapbetcountdown.com/index.jsf",
+    "depth": 1
+  },
+  {
+    "url": "https://secure",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/js/jwplayer.js",
+    "depth": 1
+  },
+  {
+    "url": "https://securel.longtailvideo.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/js/jwplayer.js",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/common/about.jsf?faces-redirect=true",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/index.jsf",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/common/contact.jsf?faces-redirect=true",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/index.jsf",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/common/contact.jsf?jsf-redirect=true",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/index.jsf",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/common/news.jsf?faces-redirect=true",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/index.jsf",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/javax.faces.resource/primefaces.css",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/javax.faces.resource/primefaces.js.jsf?ln=primefaces",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/javax.faces.resource/primefaces.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/javax.faces.resource/primefaces.js.jsf?ln=primefaces",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/css/url(",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/font/MyriadPro.eot",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpcommon.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/font/MyriadPro.eot?",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpcommon.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/font/MyriadPro.otf",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpcommon.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/font/MyriadPro.svg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpcommon.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/font/MyriadPro.ttf",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpcommon.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/image/announcement_splash_bobs_burgers_pop.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/js/functions.js?version=5",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/image/announcement_splash_buffy.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/js/functions.js?version=5",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/image/arrow_select.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpforms.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/image/background_inbox_button.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpinbox.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/image/background_keydocs_gradient_black.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpcommon.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/image/background_titlebar.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpheaderandtitlebars.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/image/background_white_mask.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpannouncements.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/image/close.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpcommon.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/image/close_small.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcppopupmenus.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/image/error.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpforms.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/image/icon_search.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/css/fcp/fcpheaderandtitlebars.css",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/static/image/blue_btn_bg.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/js/functions.js?version=5",
+    "depth": 1
+  },
+  {
+    "url": "https://www.theslapbetcountdown.com/static/static/image/grey_btn_bg.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://www.theslapbetcountdown.com/static/js/functions.js?version=5",
+    "depth": 1
+  }
+]

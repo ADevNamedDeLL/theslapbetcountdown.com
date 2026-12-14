@@ -1,0 +1,136 @@
+/* SITE HEADER */
+.header {
+  background-color: #434343;
+  height: 80px;
+  width: inherit;
+}
+.header a img {
+  float: left;
+  margin: 8px 10px 8px 20px;
+}
+.header h1 {
+  color: #ffffff;
+  font-size: 2.6em;
+  float: left;
+  margin-top: 12px;
+}
+.foxlogoborder {
+  border: 1px solid #ddb738;
+}
+/* SITE NAVIGATION */
+.headernavigation {
+  float: right;
+  margin-right: 20px;
+}
+.mainlinks {
+  text-align: right;
+  margin-top: 45px;
+}
+.mainlinks a {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1em;
+  text-decoration: none;
+  float: right;
+  padding: 0 3px;
+}
+.mainlinks a img {
+  padding: 0;
+  margin: -3px 0 0;
+}
+.mainlinks .ui-button {
+    background: none !important;
+    float: right;
+    clear: both;
+    font-size: 16px;
+    padding: 0;
+}
+.mainlinks .ui-button-text {
+    color: #fff;
+}
+.mainlinks .new .ui-button-text {
+    color: #ddb738;
+}
+.mainlinks .ui-overlaypanel {
+    background: #666;
+    width: 1008px !important;
+    text-align: center;
+    top: 80px !important;
+    left: 0 !important;
+    right: 0 !important;
+    left: 22.9% !important\9;
+    margin: auto !important;
+    padding: 10px;
+}
+/* TITLE BAR */
+.titlebar {
+  background: url('../../image/background_titlebar.jpg') no-repeat;
+  height: 43px;
+}
+.titlebar p {
+  float: clear both;
+  color: #ffffff;
+  font-size: 1.8em;
+  font-weight: 700;
+  padding-top: 7px;
+  margin-left: 58px;
+}
+.titlebar div img {
+  margin: 5px 0 0 10px;
+}
+/* SEARCH BAR */
+div.searchoptions {
+  height: 36px;
+}
+.keywordsearch {
+  width: 256px;
+  margin-top: 2px;
+}
+.keywordsearch .ui-inputfield {
+  border: 1px solid #ababab;
+  width: 214px;
+  height: 16px;
+  padding: 4px;
+  float: left;
+}
+.keywordsearch .submit {
+  background: url('../../image/icon_search.jpg') !important;
+  border-radius: 0;
+  border: 0 none;
+  text-indent: -9999px;
+  width: 30px;
+  height: 26px !important;
+  float: right;
+  margin-right: 2px !important;
+}
+.keywordsearch .ui-autocomplete-panel {
+  background: #ffffff;
+}
+.keywordsearch input {
+  font-size: 1em;
+}
+.keywordsearch .ui-autocomplete .ui-state-hover {
+  background: #ffffff !important;
+  font-size: 1em;
+}
+.ui-autocomplete-panel .ui-autocomplete-list {
+  background: #ffffff !important;
+  font-size: .8em;
+}
+.upload-button {
+  margin-top: -26px;
+  float: right;
+  width: 256px;
+  text-align: right;
+}
+.upload-button .ui-button {
+  background: #333333;
+  padding: 0;
+}
+.upload-button .ui-button-text-only .ui-button-text {
+  padding: 3px 10px;
+}
+.upload-button span.ui-button-text {
+  font-size: 14px;
+  color: #ffffff;
+}

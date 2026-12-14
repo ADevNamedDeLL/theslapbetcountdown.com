@@ -1,0 +1,19 @@
+#inbox .title {
+  margin-left: 220px;
+}
+#inbox .date {
+  margin-left: 220px;
+}
+#inbox .titleresult {
+  margin-left: 90px;
+}
+#inbox .listrow p.comments {
+  width: 200px;
+}
+.inbox_download_btn {
+  height: 25px;
+  width: 107px;
+  text-align: center;
+  padding: 10px 0;
+  background: url('../../image/background_inbox_button.png');
+}

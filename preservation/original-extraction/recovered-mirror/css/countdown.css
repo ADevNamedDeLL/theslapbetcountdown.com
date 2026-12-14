@@ -1,0 +1,31 @@
+html,td {
+font-family: helvetica, arial;
+font-size: 12px;
+font-weight: bold;
+}
+a.sizeLink,.sizeLink {
+font-family: helvetica, arial;
+font-size: 12px;
+font-weight: bold;
+color: #FFFFFF;
+}
+#countdownDisp {
+	font-size: 56px;
+	vertical-align: middle;
+	text-align: center;
+	background-color:#000000;
+	color:red;
+	font-weight:900;
+	border: 0px none;
+	margin-top:10px;
+	margin-bottom:0px;
+	width:100%;
+}
+a.targetdate,.targetdate {
+	font-size: 12px;
+	vertical-align: middle;
+	text-align: center;
+	color:white;
+	border: 0px none;
+	margin-top:0px;
+}
