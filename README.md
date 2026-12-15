@@ -27,7 +27,7 @@ The countdown uses the visitor's local device time. No new replacement artwork w
 
 A small preservation disclaimer appears at the bottom of the page.
 
-## Run locally
+## Or Run locally
 
 Open `index.html` in a browser, or run a local server from this directory:
 
